@@ -28,8 +28,8 @@ PORT = int(os.environ.get("PORT", "8090"))
 # ────────────────────────────────────────────────────────────
 # TELEGRAM CONFIG
 # ────────────────────────────────────────────────────────────
-TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "9075648807:AAHhJ8WWJdsj1qLeZCaLaaqBrErFwMVARH8")
-TELEGRAM_CHAT_ID   = os.environ.get("TELEGRAM_CHAT_ID", "-1003891414952")
+TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "9140243329:AAEslr6g8MrY3miBRDKIRfRyBLuEKCAZkTw")
+TELEGRAM_CHAT_ID   = os.environ.get("TELEGRAM_CHAT_ID", "-5454797865")
 ADMIN_CHAT_ID      = os.environ.get("ADMIN_CHAT_ID", "7335579195")
 
 START_TIME = time.time()
